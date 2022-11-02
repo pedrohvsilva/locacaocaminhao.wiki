@@ -1,1 +1,2 @@
-![Sequencia drawio](https://user-images.githubusercontent.com/89755298/198907564-02178653-0ac3-4f47-afcd-6660a9c9fce0.png)
+
+![Sequencia drawio (1)](https://user-images.githubusercontent.com/89755298/199612320-25e1d831-1d13-40e0-b66b-a488a46f83b0.png)
